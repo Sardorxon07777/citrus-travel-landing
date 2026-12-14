@@ -117,11 +117,13 @@ src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
 
   .contact{display:grid;grid-template-columns:1fr 1fr;gap:56px}
   .contactlist{display:grid;gap:0;border-top:1px solid var(--border)}
-  .contactrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;padding-left:16px;border-bottom:1px solid var(--border);border-left:3px solid var(--accent);font-size:15px;background:var(--surface);text-decoration:none;transition:background .15s ease}
-  .contactrow:hover{background:var(--bg)}
+  .contactrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px;padding-left:16px;padding-right:12px;border-bottom:1px solid var(--border);border-left:3px solid var(--accent);font-size:15px;background:var(--surface)}
   .contactrow b{font-weight:600;color:var(--primary)}
-  .contactrow span{color:var(--accent-dark);font-weight:600;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:6px}
-  .contactrow .tgicon{width:15px;height:15px;flex:none}
+  .contactrow .right{display:flex;align-items:center;gap:12px}
+  .contactrow .phone{color:var(--accent-dark);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;text-decoration:none}
+  .contactrow .tgbtn{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.02em;padding:8px 14px;border-radius:999px;background:var(--fg);color:#fff;text-decoration:none;white-space:nowrap;transition:background .15s ease}
+  .contactrow .tgbtn:hover{background:var(--accent-dark)}
+  .contactrow .tgicon{width:13px;height:13px;flex:none}
   .socialrow{display:flex;gap:14px;margin-top:24px}
   .socialbtn{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:2px;border:1px solid var(--fg);text-decoration:none;color:var(--fg)}
 
@@ -405,15 +407,14 @@ src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="contactlist">
-        <a class="contactrow" href="tel:+998550555252"><b>Call-markaz</b><span>55-055-52-52</span></a>
-        <a class="contactrow" href="tel:+998998081111"><b>Sirojiddin</b><span>99-808-11-11</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_IFTIHOR" target="_blank" rel="noopener"><b>Iftihor</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_Abbosxon" target="_blank" rel="noopener"><b>Abbos</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_Nilufar" target="_blank" rel="noopener"><b>Nilufar</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>77-396-77-99</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_Guzal" target="_blank" rel="noopener"><b>Guzal</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>70-316-77-99</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_Maftuna" target="_blank" rel="noopener"><b>Maftuna</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_Laylo" target="_blank" rel="noopener"><b>Laylo</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
-        <a class="contactrow" href="https://t.me/Citrus_laziza" target="_blank" rel="noopener"><b>Laziza</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
+        <div class="contactrow"><b>Call-markaz</b><div class="right"><a class="phone" href="tel:+998550555252">55-055-52-52</a></div></div>
+        <div class="contactrow"><b>Iftihor</b><div class="right"><a class="phone" href="tel:+998773957799">77-395-77-99</a><a class="tgbtn" href="https://t.me/Citrus_IFTIHOR" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Abbos</b><div class="right"><a class="phone" href="tel:+998773917799">77-391-77-99</a><a class="tgbtn" href="https://t.me/Citrus_Abbosxon" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Nilufar</b><div class="right"><a class="phone" href="tel:+998773967799">77-396-77-99</a><a class="tgbtn" href="https://t.me/Citrus_Nilufar" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Guzal</b><div class="right"><a class="phone" href="tel:+998703167799">70-316-77-99</a><a class="tgbtn" href="https://t.me/Citrus_Guzal" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Maftuna</b><div class="right"><a class="tgbtn" href="https://t.me/Citrus_Maftuna" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Laylo</b><div class="right"><a class="tgbtn" href="https://t.me/Citrus_Laylo" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
+        <div class="contactrow"><b>Laziza</b><div class="right"><a class="phone" href="tel:+998998081111">99-808-11-11</a><a class="tgbtn" href="https://t.me/Citrus_laziza" target="_blank" rel="noopener"><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yozish</a></div></div>
       </div>
     </div>
   </section>
