@@ -117,9 +117,11 @@ src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
 
   .contact{display:grid;grid-template-columns:1fr 1fr;gap:56px}
   .contactlist{display:grid;gap:0;border-top:1px solid var(--border)}
-  .contactrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;padding-left:16px;border-bottom:1px solid var(--border);border-left:3px solid var(--accent);font-size:15px;background:var(--surface)}
+  .contactrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;padding-left:16px;border-bottom:1px solid var(--border);border-left:3px solid var(--accent);font-size:15px;background:var(--surface);text-decoration:none;transition:background .15s ease}
+  .contactrow:hover{background:var(--bg)}
   .contactrow b{font-weight:600;color:var(--primary)}
-  .contactrow span{color:var(--accent-dark);font-weight:600;font-variant-numeric:tabular-nums}
+  .contactrow span{color:var(--accent-dark);font-weight:600;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:6px}
+  .contactrow .tgicon{width:15px;height:15px;flex:none}
   .socialrow{display:flex;gap:14px;margin-top:24px}
   .socialbtn{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:2px;border:1px solid var(--fg);text-decoration:none;color:var(--fg)}
 
@@ -403,12 +405,12 @@ src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="contactlist">
-        <div class="contactrow"><b>Call-markaz</b><span>55-055-52-52</span></div>
-        <div class="contactrow"><b>Sirojiddin</b><span>99-808-11-11</span></div>
-        <div class="contactrow"><b>Iftihor</b><span>77-395-77-99</span></div>
-        <div class="contactrow"><b>Abbos</b><span>77-391-77-99</span></div>
-        <div class="contactrow"><b>Nilufar</b><span>77-396-77-99</span></div>
-        <div class="contactrow"><b>Guzal</b><span>70-316-77-99</span></div>
+        <a class="contactrow" href="tel:+998550555252"><b>Call-markaz</b><span>55-055-52-52</span></a>
+        <a class="contactrow" href="tel:+998998081111"><b>Sirojiddin</b><span>99-808-11-11</span></a>
+        <a class="contactrow" href="https://t.me/Citrus_IFTIHOR" target="_blank" rel="noopener"><b>Iftihor</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
+        <a class="contactrow" href="https://t.me/Citrus_Abbosxon" target="_blank" rel="noopener"><b>Abbos</b><span><svg class="tgicon" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Telegram</span></a>
+        <a class="contactrow" href="tel:+998773967799"><b>Nilufar</b><span>77-396-77-99</span></a>
+        <a class="contactrow" href="tel:+998703167799"><b>Guzal</b><span>70-316-77-99</span></a>
       </div>
     </div>
   </section>
