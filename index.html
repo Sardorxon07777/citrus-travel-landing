@@ -464,6 +464,16 @@ src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
     if (el) el.addEventListener("click", goToTelegram);
   });
 
+  document.querySelectorAll(".contactrow .phone, .contactrow .tgbtn").forEach(function(el){
+    el.addEventListener("click", function(){
+      var manager = el.closest(".contactrow").querySelector("b").textContent.trim();
+      var method = el.classList.contains("tgbtn") ? "telegram" : "phone";
+      if (typeof fbq === "function") {
+        fbq("trackCustom", "ManagerClick", { manager: manager, method: method });
+      }
+    });
+  });
+
   window.addEventListener("scroll", function(){
     document.querySelector(".topbar").classList.toggle("solid", window.scrollY > 80);
   });
