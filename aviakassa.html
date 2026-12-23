@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citrus Aviakassa — dunyo bo'ylab eng arzon aviachiptalar</title>
+<meta name="description" content="Citrus Aviakassa — dunyo bo'ylab barcha yo'nalishlarga aviachiptalar, eng arzon narxlarda. 24/7 onlayn va telefon orqali buyurtma.">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1099773229356773');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1099773229356773&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+  :root{
+    --bg:#FFFFFF; --surface:#F4F7FB; --fg:#10203A; --muted:#5B6B7F;
+    --primary:#19508F; --primary-dark:#0E3765; --accent:#1AADA0; --accent-dark:#128276;
+    --border:#E3E9F0;
+    --font-display:'Fraunces',Georgia,serif;
+    --font-body:'Montserrat',-apple-system,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--fg);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img,video{max-width:100%}
+  .wrap{max-width:1140px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+  h1,h2,h3{font-family:var(--font-display);font-weight:500;margin:0;text-wrap:balance}
+  p{margin:0}
+  a{color:inherit}
+
+  .topbar{padding-block:20px;border-bottom:1px solid var(--border);background:var(--bg)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{height:30px;display:block}
+  .brand .word{font-family:var(--font-display);font-size:17px;font-weight:600;color:var(--primary-dark)}
+  .brand .word b{color:var(--accent-dark)}
+  .topcta{font-size:13.5px;font-weight:700;padding:11px 20px;border-radius:999px;background:var(--primary);color:#fff;text-decoration:none;white-space:nowrap}
+
+  .hero{position:relative;background:linear-gradient(160deg,var(--primary-dark) 0%,var(--primary) 55%,var(--accent) 130%);color:#fff;padding-block:64px 120px;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:0;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><path d="M0 200 Q200 0 400 200" stroke="white" stroke-opacity="0.08" stroke-width="2" fill="none"/></svg>');opacity:.5;pointer-events:none}
+  .hero .inner{position:relative;z-index:2;text-align:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);padding:8px 16px;border-radius:999px;margin-bottom:22px}
+  .hero h1{font-size:clamp(30px,5vw,50px);line-height:1.08;max-width:18ch;margin-inline:auto;font-weight:500}
+  .hero .sub{margin-top:18px;font-size:17px;color:rgba(255,255,255,.88);max-width:52ch;margin-inline:auto}
+  .trustrow{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .trustchip{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff}
+
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;
+    font-weight:700;font-size:14.5px;letter-spacing:.02em;padding:16px 28px;border-radius:10px;text-decoration:none;
+    transition:background .15s ease;
+  }
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-outline{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.6);padding:15px 26px;border-radius:10px}
+  .ctarow{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center}
+
+  .searchcard{position:relative;z-index:3;max-width:960px;margin:-78px auto 0;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(14,55,101,.22);padding:26px 28px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:0}
+  .searchfield{padding:12px 20px;border-right:1px solid var(--border)}
+  .searchfield:last-of-type{border-right:none}
+  .searchfield label{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .searchfield .val{font-size:16.5px;font-weight:600;color:var(--fg);font-family:var(--font-display)}
+  .searchfield .val small{display:block;font-size:12px;font-weight:400;color:var(--muted);font-family:var(--font-body)}
+  .searchbtn{background:var(--primary);color:#fff;border:none;border-radius:12px;padding:0 30px;font-weight:700;font-size:14.5px;cursor:pointer;display:flex;align-items:center;gap:8px}
+  .searchbtn:hover{background:var(--primary-dark)}
+
+  section{padding-block:88px}
+  .section-head{max-width:60ch;margin-bottom:44px;text-align:center;margin-inline:auto}
+  .section-head .kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:14px;display:block}
+  .section-head h2{font-size:clamp(24px,3.6vw,36px);color:var(--fg)}
+  .section-head p{margin-top:14px;color:var(--muted);font-size:15.5px}
+
+  .routegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .routecard{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px}
+  .routecard .path{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:17px;color:var(--primary-dark)}
+  .routecard .path svg{width:16px;height:16px;color:var(--accent-dark);flex:none}
+  .routecard .date{margin-top:8px;font-size:12.5px;color:var(--muted)}
+  .routecard .pricerow{margin-top:16px;padding-top:14px;border-top:1px dashed var(--border);display:flex;align-items:baseline;justify-content:space-between}
+  .routecard .price{font-family:var(--font-display);font-size:21px;font-weight:600;color:var(--accent-dark)}
+  .routecard .pricelabel{font-size:11.5px;color:var(--muted)}
+
+  .whychoose{background:var(--surface)}
+  .whygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+  .whyitem{text-align:center}
+  .whyitem .ic{width:52px;height:52px;border-radius:14px;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--accent-dark)}
+  .whyitem h3{font-size:16px;font-weight:600;margin-bottom:8px}
+  .whyitem p{font-size:13.5px;color:var(--muted)}
+
+  .closing{position:relative;color:#fff;padding-block:90px;text-align:center;overflow:hidden;background:linear-gradient(160deg,var(--primary-dark) 0%,var(--primary) 100%)}
+  .closing .inner{position:relative;z-index:2}
+  .closing h2{color:#fff;font-size:clamp(26px,4vw,40px);max-width:26ch;margin-inline:auto}
+  .closing p{color:rgba(255,255,255,.82);margin-top:14px;max-width:48ch;margin-inline:auto;font-size:16px}
+
+  footer{padding-block:28px;border-top:1px solid var(--border)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
+
+  @media (max-width:900px){
+    .searchcard{grid-template-columns:1fr 1fr;grid-auto-rows:auto;margin-top:-50px}
+    .searchfield{border-right:none;border-bottom:1px solid var(--border)}
+    .searchbtn{grid-column:span 2;margin-top:14px;padding:16px}
+    .routegrid{grid-template-columns:1fr 1fr}
+    .whygrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .routegrid{grid-template-columns:1fr}
+    .whygrid{grid-template-columns:1fr}
+    .searchcard{grid-template-columns:1fr}
+    .searchbtn{grid-column:span 1}
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Citrus">
+      <span class="word">Citrus <b>Aviakassa</b></span>
+    </div>
+    <a class="topcta" href="#" id="topcta">Bog'lanish</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap inner">
+    <span class="eyebrow">✈ Aviachiptalar — dunyo bo'ylab</span>
+    <h1>Dunyo bo'ylab eng arzon aviachiptalar — bir joydan</h1>
+    <p class="sub">Rossiya, Yevropa, Osiyo va boshqa barcha yo'nalishlarga — rasmiy aviakompaniyalar orqali, eng qulay narxlarda. Buyurtma berish uchun qo'ng'iroq qiling yoki Telegram orqali yozing.</p>
+    <div class="trustrow">
+      <span class="trustchip">🕐 24/7 aloqada</span>
+      <span class="trustchip">🌍 Dunyo bo'ylab barcha yo'nalishlar</span>
+      <span class="trustchip">💸 Eng arzon narxlar</span>
+      <span class="trustchip">✅ Rasmiy aviakompaniyalar</span>
+    </div>
+    <div class="ctarow">
+      <a class="btn-primary" href="#" id="herocta">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Telegram orqali buyurtma
+      </a>
+      <a class="btn-outline" href="tel:+998550555252">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        55-055-52-52
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="searchcard">
+    <div class="searchfield">
+      <label>Qayerdan</label>
+      <div class="val">Toshkent <small>TAS</small></div>
+    </div>
+    <div class="searchfield">
+      <label>Qayerga</label>
+      <div class="val">Istalgan shahar <small>Dunyo bo'ylab</small></div>
+    </div>
+    <div class="searchfield">
+      <label>Sana</label>
+      <div class="val">Sizga qulay kun <small>Moslashuvchan</small></div>
+    </div>
+    <button class="searchbtn" onclick="document.getElementById('herocta').click()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Narx so'rash
+    </button>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="section-head">
+      <span class="kicker">Mashhur yo'nalishlar</span>
+      <h2>Haftaning qaynoq narxlari</h2>
+      <p>Narxlar aviakompaniya tizimiga bog'liq holda o'zgarib turadi — aniq va eng so'nggi narxni Telegram yoki qo'ng'iroq orqali bilib oling.</p>
+    </div>
+    <div class="routegrid">
+      <div class="routecard">
+        <div class="path"><span>Toshkent</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Moskva</span></div>
+        <div class="date">Har kuni reyslar bor</div>
+        <div class="pricerow"><span class="price">950 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+      <div class="routecard">
+        <div class="path"><span>Samarqand</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Moskva</span></div>
+        <div class="date">Haftasiga bir necha reys</div>
+        <div class="pricerow"><span class="price">2 968 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+      <div class="routecard">
+        <div class="path"><span>Toshkent</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sochi</span></div>
+        <div class="date">Qishki mavsum reyslari</div>
+        <div class="pricerow"><span class="price">948 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+      <div class="routecard">
+        <div class="path"><span>Urganch</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Moskva</span></div>
+        <div class="date">To'g'ridan-to'g'ri reys</div>
+        <div class="pricerow"><span class="price">3 150 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+      <div class="routecard">
+        <div class="path"><span>Toshkent</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ufa</span></div>
+        <div class="date">Bag'aj 23 kg kiritilgan</div>
+        <div class="pricerow"><span class="price">1 390 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+      <div class="routecard">
+        <div class="path"><span>Toshkent</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Yekaterinburg</span></div>
+        <div class="date">Bag'aj 23 kg kiritilgan</div>
+        <div class="pricerow"><span class="price">1 533 000</span><span class="pricelabel">so'mdan / UZS</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="whychoose">
+  <div class="wrap">
+    <section>
+      <div class="section-head">
+        <span class="kicker">Nega aynan biz</span>
+        <h2>Citrus Aviakassa bilan ishonchli safar</h2>
+      </div>
+      <div class="whygrid">
+        <div class="whyitem">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 7v5l3.5 2.1M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>24/7 aloqa</h3>
+          <p>Istalgan vaqtda — kechqurun ham, dam olish kunlari ham javob olasiz.</p>
+        </div>
+        <div class="whyitem">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3.5 19 12 2.5 20.5 19M3.5 19h17M3.5 19 7 15m13.5 4L17 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Dunyo bo'ylab</h3>
+          <p>Rossiya, Yevropa, Osiyo va boshqa barcha yo'nalishlarga chiptalar.</p>
+        </div>
+        <div class="whyitem">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v20m5-17H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Eng arzon narx</h3>
+          <p>Bozordagi eng raqobatbardosh narxlarni qidirib topamiz.</p>
+        </div>
+        <div class="whyitem">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="m9 12 2 2 4-4M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Rasmiy kafolat</h3>
+          <p>Faqat rasmiy aviakompaniyalar orqali, 100% kafolatlangan bron.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="wrap">
+  <section style="padding-top:0">
+    <div class="closing">
+      <div class="inner wrap">
+        <span class="eyebrow">Citrus Aviakassa</span>
+        <h2>Chiptangizni hoziroq buyurtma qiling</h2>
+        <p>Yo'nalish va sanani ayting — eng qulay narxni toping va biletni onlayn bron qilamiz. 24/7 aloqadamiz.</p>
+        <div class="ctarow">
+          <a class="btn-primary" href="#" id="closingcta">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21.5 4.5 2.5 12l6 2.2m13-9.7-3 16-7-5m10-11-10 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Telegram orqali yozish
+          </a>
+          <a class="btn-outline" href="tel:+998550555252">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Qo'ng'iroq qilish
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Citrus Aviakassa — aviachiptalar xizmati</span>
+    <span>@citrustraveluz</span>
+  </div>
+</footer>
+
+<script>
+  var TG_LINK = "https://t.me/+Gk2U_W1Klrw4YTAy";
+  function goToTelegram(e){
+    e.preventDefault();
+    if (typeof fbq === "function") { fbq('track', 'Lead'); }
+    window.location.href = TG_LINK;
+  }
+  ["topcta","herocta","closingcta"].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener("click", goToTelegram);
+  });
+</script>
+</body>
+</html>
